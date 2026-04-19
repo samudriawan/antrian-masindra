@@ -1,0 +1,12 @@
+
+> tmp-app@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.2 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://1.1.1.57:3000
+✓ Ready in 436ms
+
+ GET /api/names 500 in 213ms (next.js: 195ms, application-code: 18ms)
+ GET /api/names 200 in 63ms (next.js: 47ms, application-code: 16ms)
+^C^C

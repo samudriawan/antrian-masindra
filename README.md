@@ -1,36 +1,52 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Employee Management App
 
-## Getting Started
+Welcome to the Employee Management App! This is a simple, easy-to-use web application for managing employee data. All the information you enter into the app is automatically and safely saved into an Excel file.
 
-First, run the development server:
+## 📋 Key Features
+- **Add Employee**: Enter new employee details (Nomor/Number, Nama/Name, Umur/Age, Alamat/Address). The "Nomor" field is optional.
+- **Edit Employee**: Update existing employee information.
+- **Delete Employee**: Remove an employee from the list.
+- **Auto-Save**: Everything is saved directly to an Excel spreadsheet.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🚀 How to Run the Application
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+If you are opening this for the first time, follow these simple steps:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Step 1: Prerequisites (First-time only)
+1. Make sure you have **Node.js** installed on your computer. If you don't have it, download and install it from the [official Node.js website](https://nodejs.org/) (Choose the "LTS" version).
+2. Open this project folder (`Antrian`) on your computer.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Step 2: Install Required Files (First-time only)
+1. Open your **Terminal** or **Command Prompt** inside this folder. (A quick way on Windows is to click the folder's address bar at the top, type `cmd`, and press Enter).
+2. Type the following command and press Enter:
+   ```bash
+   npm install
+   ```
+3. Wait a few minutes for the installation to finish.
 
-## Learn More
+### Step 3: Start the App
+1. In the same Terminal or Command Prompt, type the following command and press Enter:
+   ```bash
+   npm run dev
+   ```
+2. **Leave this black window open** as long as you are using the app.
+3. Open your web browser (like Google Chrome, Edge, or Safari).
+4. Type this exact address into the top bar and press Enter:
+   **`http://localhost:3000`**
 
-To learn more about Next.js, take a look at the following resources:
+You are now ready to use the app! 🎉
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📁 Where is my data saved?
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Your data is automatically saved in an Excel file located in your project folder here:
+`database/namelist.xlsx`
 
-## Deploy on Vercel
+**⚠️ IMPORTANT WARNING:** 
+You can open this Excel file to view your data manually, but **please make sure to close the Excel file** before using the web application to add, edit, or delete employees. If the Excel file is left open in Microsoft Excel, the app might not be able to save your new changes.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🛑 How to Stop the App
+When you are completely done using the app:
+1. Go back to the Terminal or Command Prompt window.
+2. Press `Ctrl + C` on your keyboard.
+3. If it asks "Terminate batch job (Y/N)?", type `Y` and press Enter.
+4. You can now close the window.
